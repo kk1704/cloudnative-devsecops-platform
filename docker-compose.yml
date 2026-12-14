@@ -1,0 +1,6 @@
+services:
+  api:
+    build: .
+    image: opspilot-api:dev
+    ports:
+      - "8000:8000"
